@@ -1,0 +1,8 @@
+[project]
+name = "spaceship-titanic"
+version = "0.1.0"
+description = "ML Pipeline Project"
+authors = [
+  {name = "Davina"}
+]
+dependencies = []

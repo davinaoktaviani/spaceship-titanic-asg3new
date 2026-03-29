@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/_init_.py
+src/features.py
+src/ingest.py
+src/pipeline.py
+src/train.py
+src/spaceship_titanic.egg-info/PKG-INFO
+src/spaceship_titanic.egg-info/SOURCES.txt
+src/spaceship_titanic.egg-info/dependency_links.txt
+src/spaceship_titanic.egg-info/top_level.txt
